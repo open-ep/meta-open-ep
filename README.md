@@ -3,6 +3,9 @@
 Yocto Project / OpenEmbedded layer for
 [Open-EP](https://www.open-ep.org) PIXPAPER e-paper modules.
 
+The layer is listed in the
+[OpenEmbedded Layer Index](https://layers.openembedded.org/layerindex/branch/master/layer/meta-open-ep/).
+
 Adding the layer changes nothing in a build until you install a package or
 enable a feature described below.
 
